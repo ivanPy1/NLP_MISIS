@@ -10,3 +10,7 @@
 
 # Homework 2: Generative QA with Pretrained Encoder
 Генеративная система вопросов-ответов с замороженным энкодером DistilBERT, дообученным на SQuAD, и обучаемым компактным трансформер-декодером. Ответы генерируются авторегрессивно, а не извлекаются.
+
+# Homework 3: Audio Classification
+В ноутбуке `audio_classification.ipynb` реализована архитектура CNN-модели AudioCNN для классификации мел-спектрограмм. Также в классе `AudioClassificationModule` реализованы методы `training_step` и `validation_step` для проведения шагов обучения и валидации с расчётом loss и метрик.
+
